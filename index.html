@@ -13,11 +13,10 @@
 img{width:120px;image-rendering:pixelated;border-radius:24px}h1{margin:12px 0 4px;font-size:34px}p{color:#9fb0e0;max-width:30em}
 a.b{display:inline-block;margin-top:14px;padding:14px 26px;border-radius:12px;background:#ff1f5a;color:#fff;text-decoration:none;font-weight:700}</style></head>
 <body><main><img src="icon-512.png" alt="Absol"><h1>Absolute</h1>
-<p id="t">Per avere l'icona sul telefono: <b>Android</b> menu ⋮ → "Aggiungi a schermata Home"; <b>iPhone</b> Safari → Condividi → "Aggiungi alla schermata Home". Poi apri Absolute da lì.</p>
+<p id="t">Per avere l'icona sul telefono, <b>non</b> premere il pulsante qui sotto:<br><b>Android (Chrome)</b>: menu ⋮ in alto → "Aggiungi a schermata Home" (o "Installa app").<br><b>iPhone (Safari)</b>: tasto Condividi in basso → "Aggiungi alla schermata Home".<br>Poi apri Absolute dall'icona sulla Home.</p>
 <a class="b" href="https://claude.ai/artifact/RrSCXKTZyYeLZ6ReSsqH53">Apri Absolute</a></main>
 <script>
-// Si apre l'app solo quando si parte dall'icona sulla Home (modalità app, o indirizzo ?vai del manifest).
-// Aperta da un link normale mostra le istruzioni e non cambia l'indirizzo.
-const daHome=/[?&]vai\b/.test(location.search)||navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;
-if(daHome)location.replace('https://claude.ai/artifact/RrSCXKTZyYeLZ6ReSsqH53');
+// Questa pagina NON va mai da sola su claude.ai, tranne in un caso: iPhone aperto dall'icona sulla Home (navigator.standalone).
+// Su Android l'icona apre apri.html (start_url del manifest), che porta all'app.
+if(navigator.standalone===true)location.replace('https://claude.ai/artifact/RrSCXKTZyYeLZ6ReSsqH53');
 </script></body></html>
