@@ -1,1 +1,8 @@
-<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><title>Absolute</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.webmanifest"><meta http-equiv="refresh" content="0;url=https://claude.ai/artifact/RrSCXKTZyYeLZ6ReSsqH53"><style>body{background:#091621;color:#f2f6ff;font:17px system-ui;text-align:center;padding:40px}a{color:#ff5c8f}</style></head><body><p>Apro Absolute… <a href="https://claude.ai/artifact/RrSCXKTZyYeLZ6ReSsqH53">tocca qui se non si apre</a></p><script>location.replace("https://claude.ai/artifact/RrSCXKTZyYeLZ6ReSsqH53")</script></body></html>
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><title>Absolute</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.webmanifest"><style>body{background:#091621;color:#f2f6ff;font:17px system-ui;text-align:center;padding:40px}a{color:#ff5c8f}</style></head><body><p>Apro Absolute… <a id="go" href="https://claude.ai/artifact/RrSCXKTZyYeLZ6ReSsqH53">tocca qui se non si apre</a></p><script>
+// Link dell'app: di base quella di Francesco. Gli amici usano home.html?a=<codice della loro copia> (la parte dopo /artifact/).
+// Il codice si ricorda (localStorage) per l'icona Android/PC che apre apri.html; su iPhone l'icona riapre questo stesso indirizzo col ?a=.
+var D='https://claude.ai/artifact/RrSCXKTZyYeLZ6ReSsqH53',A=D;
+try{var q=new URLSearchParams(location.search).get('a')||'';q=q.replace(/^.*\/artifact\//,'').trim();
+ if(/^[A-Za-z0-9_-]{8,40}$/.test(q))localStorage.setItem('absApp',q);
+ var s=localStorage.getItem('absApp');if(s&&/^[A-Za-z0-9_-]{8,40}$/.test(s))A='https://claude.ai/artifact/'+s}catch(e){}
+document.getElementById('go').href=A;location.replace(A)</script></body></html>
